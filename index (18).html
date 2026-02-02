@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Trang Đăng Ký Xét Tuyển Trực Tuyến</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#3182ce", // Standard blue from the screenshot
+                        secondary: "#2f855a", // Professional green accent
+                        "background-light": "#f7fafc",
+                        "background-dark": "#1a202c",
+                    },
+                    fontFamily: {
+                        display: ["Inter", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.375rem",
+                    },
+                },
+            },
+        };
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        input:focus, select:focus {
+            outline: none;
+            border-color: #3182ce !important;
+            box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-800 dark:text-slate-200 min-h-screen transition-colors duration-200">
+<header class="bg-white dark:bg-slate-900 shadow-sm border-b border-slate-200 dark:border-slate-800 sticky top-0 z-50">
+<div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<img src="image (2).png" width="53" height="53" alt=""/>HUONG LAN &amp; MINH QUAN</div>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-primary font-medium hover:text-blue-700 transition-colors" href="index.html">Trang chủ</a>
+<a class="text-primary font-medium hover:text-blue-700 transition-colors" href="#">Thông tin tuyển sinh</a>
+<a class="text-primary font-medium hover:text-blue-700 transition-colors" href="#">Hướng dẫn thủ tục nhập học</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-icons text-slate-500 dark:text-slate-400">dark_mode</span>
+</button>
+<button class="md:hidden p-2">
+<span class="material-icons">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-5xl mx-auto px-4 py-12">
+<div class="text-center mb-10">
+<h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white mb-2 uppercase tracking-wide">
+                ĐĂNG KÝ XÉT TUYỂN TRỰC TUYẾN NĂM 2026
+            </h1>
+<div class="h-1.5 w-24 bg-secondary mx-auto rounded-full"></div>
+<p class="mt-4 text-slate-500 dark:text-slate-400">Vui lòng điền đầy đủ và chính xác các thông tin dưới đây để thực hiện đăng ký.</p>
+</div>
+<form class="bg-white dark:bg-slate-900 shadow-xl rounded-xl overflow-hidden border border-slate-200 dark:border-slate-800">
+<div class="bg-primary px-6 py-4 flex items-center gap-2">
+<span class="material-icons text-white">person</span>
+<h2 class="text-white font-bold text-lg uppercase tracking-wider">I. THÔNG TIN CÁ NHÂN</h2>
+</div>
+<div class="p-8 space-y-8">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="fullname">
+                        Họ tên <span class="text-red-500">*</span>
+</label>
+<input class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="fullname" name="fullname" placeholder="Nhập họ và tên khai sinh của bạn" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="dob">
+                            Ngày sinh <span class="text-red-500">*</span>
+</label>
+<div class="relative">
+<input class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="dob" name="dob" required="" type="date"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="gender">
+                            Giới tính <span class="text-red-500">*</span>
+</label>
+<select class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="gender" name="gender" required="">
+<option value="Nam">Nam</option>
+<option value="Nữ">Nữ</option>
+<option value="Khác">Khác</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="level">
+                            Trình độ văn hóa <span class="text-red-500">*</span>
+</label>
+<select class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="level" name="level" required="">
+<option value="THCS">THCS</option>
+<option value="THPT">THPT</option>
+<option value="Khác">Khác</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="school">
+                        Tên trường THCS <span class="text-red-500">*</span>
+</label>
+<input class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="school" name="school" placeholder="Nhập đầy đủ tên trường THCS bạn đã tốt nghiệp" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="student_phone">
+                            Điện thoại học sinh <span class="text-red-500">*</span>
+</label>
+<input class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="student_phone" name="student_phone" placeholder="Số điện thoại di động" required="" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="parent_phone">
+                            Điện thoại phụ huynh
+                        </label>
+<input class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="parent_phone" name="parent_phone" placeholder="Số điện thoại của bố hoặc mẹ" type="tel"/>
+</div>
+<div class="md:col-span-2 space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="address">
+                            Địa chỉ liên hệ <span class="text-red-500">*</span>
+</label>
+<input class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="address" name="address" placeholder="Số nhà, tên đường, phường/xã, quận/huyện, tỉnh/thành phố" required="" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="email">
+                            Email
+                        </label>
+<input class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="email" name="email" placeholder="example@gmail.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300" for="priority">
+                            Đối tượng ưu tiên (nếu có)
+                        </label>
+<input class="w-full px-4 py-2.5 rounded-md border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white focus:ring-2 focus:ring-primary focus:border-transparent transition-all" id="priority" name="priority" placeholder="Con thương binh, hộ nghèo, ..." type="text"/>
+</div>
+</div>
+</div>
+<div class="bg-slate-50 dark:bg-slate-800/50 px-8 py-6 border-t border-slate-200 dark:border-slate-700 flex flex-col md:flex-row items-center justify-between gap-4">
+<p class="text-xs text-slate-500 dark:text-slate-400 italic">
+                    Lưu ý: Các trường có dấu (<span class="text-red-500">*</span>) là bắt buộc.
+                </p>
+<div class="flex gap-4 w-full md:w-auto">
+<button class="flex-1 md:flex-none px-6 py-2.5 border border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 font-semibold rounded-md hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" type="reset">
+                        Xóa thông tin
+                    </button>
+<button class="flex-1 md:flex-none px-10 py-2.5 bg-secondary hover:bg-green-700 text-white font-bold rounded-md shadow-lg shadow-green-900/20 transform hover:-translate-y-0.5 transition-all active:scale-95" type="submit">
+                        GỬI ĐĂNG KÝ
+                    </button>
+</div>
+</div>
+</form>
+<div class="hidden mt-8 p-4 bg-green-100 dark:bg-green-900/30 border border-green-200 dark:border-green-800 rounded-lg text-green-800 dark:text-green-300 flex items-center gap-3" id="success-message">
+<span class="material-icons">check_circle</span>
+<span>Thông tin của bạn đã được gửi thành công! Chúng tôi sẽ liên hệ lại sớm nhất.</span>
+</div>
+</main>
+<footer class="mt-20 py-8 bg-slate-900 text-slate-400 text-center text-sm">
+<div class="max-w-6xl mx-auto px-4">
+<p>© 2025 Hệ thống tuyển sinh trực tuyến. Bảo lưu mọi quyền.</p>
+<div class="mt-4 flex justify-center space-x-6">
+<a class="hover:text-white transition-colors" href="#">Chính sách bảo mật</a>
+<a class="hover:text-white transition-colors" href="#">Điều khoản dịch vụ</a>
+<a class="hover:text-white transition-colors" href="#">Liên hệ hỗ trợ</a>
+</div>
+</div>
+</footer>
+<script>
+        // Simple form handling for demo purposes
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const successMsg = document.getElementById('success-message');
+            successMsg.classList.remove('hidden');
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+            this.reset();
+            setTimeout(() => {
+                successMsg.classList.add('hidden');
+            }, 5000);
+        });
+    </script>
+
+</body></html>
